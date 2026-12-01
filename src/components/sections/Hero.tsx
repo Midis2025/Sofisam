@@ -125,13 +125,13 @@ export function Hero() {
             transition={{ duration: 0.85, ease: EASE, delay: 0.32 }}
             className="lg:col-span-5 xl:col-span-4 lg:text-right flex flex-col lg:items-end justify-end pb-1 mt-6 lg:mt-0"
           >
-            <p className="text-[0.6875rem] font-mono uppercase tracking-[0.22em] text-[#C7A46A]">
+            <p className="text-[0.6875rem] uppercase tracking-[0.22em] text-[#C7A46A]">
               WORLD HEADQUARTERS
             </p>
             <p className="mt-1 text-sm sm:text-base font-light text-white/95">
               Dubai Multi Commodities Centre
             </p>
-            <p className="text-xs text-white/60 font-mono mt-0.5">
+            <p className="text-xs text-white/60 mt-0.5">
               Dubai, United Arab Emirates
             </p>
           </motion.div>
@@ -145,7 +145,7 @@ export function Hero() {
           className="pt-5 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs"
         >
           <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-            <span className="text-[0.6875rem] font-mono uppercase tracking-[0.22em] text-[#C7A46A]">
+            <span className="text-[0.6875rem] uppercase tracking-[0.22em] text-[#C7A46A]">
               GLOBAL PLATFORM:
             </span>
             <span className="text-[0.6875rem] font-medium uppercase tracking-[0.22em] text-white/90">
@@ -154,7 +154,7 @@ export function Hero() {
           </div>
 
           {/* Subtle Vertical Scroll Indicator (Aligns with Global Right Edge) */}
-          <div className="hidden md:flex items-center gap-1.5 text-[0.6875rem] font-mono uppercase tracking-[0.2em] text-white/50">
+          <div className="hidden md:flex items-center gap-1.5 text-[0.6875rem] uppercase tracking-[0.2em] text-white/50">
             <span>SCROLL</span>
             <span className="inline-block text-[0.65rem] animate-pulse">↓</span>
           </div>

@@ -91,6 +91,7 @@ const organisationSchema = {
   address: {
     '@type': 'PostalAddress',
     streetAddress: contact.address.line1,
+    postOfficeBoxNumber: contact.address.poBox.replace(/\D/g, ''),
     addressLocality: contact.address.locality,
     addressRegion: contact.address.region,
     postalCode: contact.address.postalCode,

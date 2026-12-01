@@ -1,9 +1,9 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowUpRight, MapPin, Mail, Phone, MessageSquare } from 'lucide-react';
+import { ArrowUpRight, MapPin, Mail, Phone } from 'lucide-react';
 
-import { contact, copyright, site } from '@/data/site';
+import { contact, copyright } from '@/data/site';
 import { services } from '@/data/services';
 import { Logo } from '@/components/ui/Logo';
 import { Button } from '@/components/ui/Button';
@@ -33,7 +33,7 @@ const mapHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComp
  * - Structured navigation columns with hairline separators
  * - Direct contact channels with interactive hover states
  * - Global presence indicators
- * - Legal statement & smooth return-to-top
+ * - Legal statement
  */
 export function Footer() {
   const { openEnquiryModal } = useEnquiryModal();
@@ -50,7 +50,7 @@ export function Footer() {
             <p className="mt-4 max-w-[42ch] font-display text-lg text-[var(--ivory)] font-light leading-snug">
               International Strategic Consulting, Advisory and Structuring Firm.
             </p>
-            <p className="mt-2 text-xs uppercase tracking-widest text-[var(--brass)] font-semibold">
+            <p className="t-label mt-3 text-gold">
               World Headquarters · Dubai Multi Commodities Centre
             </p>
           </div>
@@ -73,7 +73,7 @@ export function Footer() {
                   <Mail className="h-3.5 w-3.5 text-[var(--brass)]" />
                   <span>{contact.email}</span>
                 </a>
-                <span className="text-[var(--line-strong)]">|</span>
+                <span aria-hidden className="text-[var(--line-strong)]">|</span>
                 <a
                   href={`tel:${contact.phoneHref}`}
                   className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ivory)] hover:text-[var(--gold)] transition-colors"
@@ -124,7 +124,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/services"
-                  className="inline-block text-xs uppercase tracking-wider text-[var(--brass)] font-semibold hover:underline pt-2"
+                  className="inline-block pt-2 t-label text-gold hover:underline"
                 >
                   View All Capabilities →
                 </Link>
@@ -172,7 +172,7 @@ export function Footer() {
               href={mapHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--brass)] hover:text-[var(--ivory)] transition-colors"
+              className="group mt-4 inline-flex items-center gap-1.5 t-label text-gold hover:text-[var(--ivory)] transition-colors"
             >
               <MapPin className="h-3.5 w-3.5" />
               <span>Location in Dubai</span>
@@ -185,7 +185,7 @@ export function Footer() {
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 py-4 border-b border-[var(--line)]">
           <div className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[var(--brass)] animate-pulse" />
-            <span className="text-xs uppercase tracking-widest text-[var(--stone)] font-mono">
+            <span className="text-xs uppercase tracking-widest text-[var(--stone)]">
               International Reach
             </span>
           </div>
@@ -201,7 +201,7 @@ export function Footer() {
         </div>
 
         {/* Legal & Copyright */}
-        <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[var(--stone)]">
+        <div className="mt-6 flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-4 text-xs text-[var(--stone)]">
           <p>© {YEAR} {copyright}</p>
           <div className="flex items-center gap-6">
             <span>Dubai, United Arab Emirates</span>

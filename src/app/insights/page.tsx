@@ -65,7 +65,7 @@ export default function InsightsPage() {
               {categories.map((c) => (
                 <li
                   key={c}
-                  className="px-3 py-1 rounded-[var(--r-sm)] border border-[var(--line-soft)] bg-[var(--plate)]/60 text-[0.6875rem] uppercase font-medium text-[var(--sage)]"
+                  className="px-3 py-1 rounded-[var(--r-sm)] border border-[var(--line-soft)] bg-plate/60 text-[0.6875rem] uppercase font-medium text-[var(--sage)]"
                 >
                   {c}
                 </li>
@@ -87,7 +87,7 @@ export default function InsightsPage() {
                 {/* Content (Left Column on Desktop, First on Mobile) */}
                 <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 lg:p-10 order-1">
                   <div>
-                    <div className="flex items-center gap-3 text-xs text-[var(--stone)] font-mono">
+                    <div className="flex items-center gap-3 text-xs text-[var(--stone)]">
                       <span className="text-[var(--gold)] font-semibold uppercase">{featuredInsight.category}</span>
                       <span>·</span>
                       <time dateTime={featuredInsight.isoDate}>{featuredInsight.date}</time>
@@ -97,7 +97,7 @@ export default function InsightsPage() {
 
                     <h2
                       id="featured-heading"
-                      className="mt-4 font-display text-2xl sm:text-3xl font-light text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors leading-snug"
+                      className="t-h3 mt-4 text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors"
                     >
                       {featuredInsight.title}
                     </h2>
@@ -111,7 +111,7 @@ export default function InsightsPage() {
                     <span className="text-xs uppercase tracking-wider text-[var(--stone)] font-medium">
                       Executive Analysis
                     </span>
-                    <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--gold)] group-hover:translate-x-1 transition-transform">
+                    <span className="inline-flex items-center gap-2 t-label text-[var(--gold)] group-hover:translate-x-1 transition-transform">
                       <span>Read Perspective</span>
                       <ArrowUpRight className="h-4 w-4" />
                     </span>
@@ -127,7 +127,6 @@ export default function InsightsPage() {
                     alt={featuredImage.alt}
                     sizes="(min-width: 1024px) 60vw, 100vw"
                     focal={featuredImage.focal}
-                    priority
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent lg:hidden" />

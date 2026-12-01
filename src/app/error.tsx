@@ -15,11 +15,11 @@ export default function GlobalError({
   }, [error]);
 
   return (
-    <section className="min-h-screen flex items-center justify-center bg-[#FAF7F2] text-[#171717] p-6">
+    <section className="min-h-screen flex items-center justify-center bg-[var(--void)] text-[var(--ivory)] p-6">
       <div className="max-w-md text-center">
-        <p className="text-xs uppercase tracking-widest text-[#7A5D33] font-mono">Error</p>
-        <h1 className="mt-2 text-2xl font-display font-light">An unexpected error occurred.</h1>
-        <p className="mt-3 text-sm text-[#625F59]">
+        <p className="t-label text-gold">Error</p>
+        <h1 className="t-h3 mt-2">An unexpected error occurred.</h1>
+        <p className="mt-3 t-small text-[var(--sage)]">
           Please try again or return to the home page.
         </p>
         <div className="mt-6 flex items-center justify-center gap-4">

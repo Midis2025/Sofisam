@@ -71,7 +71,7 @@ export function ServiceShowcase() {
                   className={`group relative p-8 transition-all duration-300 cursor-pointer rounded-[var(--r-lg)] border ${
                     isActive
                       ? 'border-[var(--line-strong)] bg-[var(--plate)] shadow-[var(--shadow-plate)]'
-                      : 'border-transparent bg-transparent hover:bg-[var(--plate)]/40 hover:border-[var(--line-soft)]'
+                      : 'border-transparent bg-transparent hover:bg-plate/40 hover:border-[var(--line-soft)]'
                   }`}
                 >
                   {/* Gold Left Highlight Marker */}
@@ -160,7 +160,7 @@ export function ServiceShowcase() {
                     <Picture
                       name={s.hero.image}
                       alt={s.hero.imageAlt}
-                      sizes="45vw"
+                      sizes="(min-width:1024px) 1200px, 100vw"
                       focal={s.hero.focal}
                       className="h-full w-full object-cover"
                     />
@@ -170,12 +170,12 @@ export function ServiceShowcase() {
                     />
                     <div className="absolute inset-x-0 bottom-0 p-8 text-white z-10">
                       <div className="flex items-center justify-between">
-                        <p className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                        <p className="t-label text-[#e8c89b]">
                           Core Discipline
                         </p>
                         <span className="text-xs text-white/60">SOFISAM FZCO</span>
                       </div>
-                      <h4 className="mt-2 font-display text-2xl text-white font-light">
+                      <h4 className="t-card mt-2 text-white">
                         {s.title}
                       </h4>
                       <p className="mt-2 text-xs text-white/80 leading-relaxed max-w-[34ch]">
@@ -211,7 +211,7 @@ export function ServiceShowcase() {
                 <button
                   type="button"
                   onClick={() => setMobileExpanded(isExpanded ? null : i)}
-                  className="w-full flex items-center justify-between p-5 sm:p-6 text-left focus:outline-none"
+                  className="w-full flex items-center justify-between p-5 sm:p-6 text-left"
                 >
                   <div>
                     <h3 className="t-card text-[var(--ivory)] font-medium">

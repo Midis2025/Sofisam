@@ -112,7 +112,7 @@ export function ExecutivePerspective() {
 
                   <div className="mt-6 pt-3.5 border-t border-[var(--line-soft)] flex items-center justify-between text-[0.6875rem] text-[var(--stone)] uppercase tracking-wider">
                     <span>Advisory Ethos</span>
-                    <span className="text-[var(--brass)] font-medium">SOFISAM</span>
+                    <span className="text-gold font-semibold">SOFISAM</span>
                   </div>
                 </motion.div>
               );
@@ -135,7 +135,7 @@ export function ExecutivePerspective() {
                 <Picture
                   name="dubai-executive-dialogue"
                   alt="Senior Arab executive and corporate advisory partner in confidential strategic discussion in an executive boardroom"
-                  sizes="(min-width: 1280px) 50vw, 100vw"
+                  sizes="(min-width: 1280px) 1100px, 100vw"
                   focal="45% 45%"
                   className="h-full w-full object-cover"
                 />
@@ -146,7 +146,7 @@ export function ExecutivePerspective() {
               />
               <div className="absolute inset-x-0 bottom-0 p-8 flex items-baseline justify-between text-white z-10">
                 <div>
-                  <p className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                  <p className="t-label text-[#e8c89b]">
                     Direct Ownership Vantage
                   </p>
                   <p className="mt-1 font-display text-lg text-white font-light">

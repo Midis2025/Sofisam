@@ -7,9 +7,10 @@ import { useReducedMotion } from 'framer-motion';
  * The masthead's ground: a fixed-camera timelapse of the Dubai Marina towers,
  * the clouds moving over them through an afternoon.
  *
- * One 1920×1080 clip serves every shape of masthead, cropped by
+ * One 1920×1080 clip serves every landscape masthead, cropped by
  * `object-cover` around `position` — the tower cluster sits left of centre,
  * so the crop is held there and a tall phone frame still keeps it in view.
+ * Portrait frames get a pre-cut copy of the same clip (see FILM_PORTRAIT).
  *
  * The clip is a single forward pass, not a palindrome, so it is not left to
  * `loop` (which would jump from the last frame back to the first). Instead the
@@ -22,6 +23,14 @@ import { useReducedMotion } from 'framer-motion';
  */
 
 const FILM = '/videos/hero-film.mp4';
+/**
+ * The same clip cut to the 810×1080 window a portrait frame actually shows.
+ * It is taken at x = 0.38 × (1920 − 810), so at the masthead's 38% position
+ * it reproduces the full clip's crop exactly for any frame up to 3:4, at the
+ * same source sharpness, for a fifth of the bytes.
+ */
+const FILM_PORTRAIT = '/videos/hero-film-portrait.mp4';
+const PORTRAIT_MAX = 0.75;
 const POSTER = '/videos/hero-film-poster.webp';
 
 /** Seconds before the end at which the film starts dissolving to the poster. */
@@ -87,6 +96,19 @@ export function HeroFilm({ position = '48% 50%' }: { position?: string }) {
 
   const frame = useRef<HTMLDivElement>(null);
   const film = useRef<HTMLVideoElement>(null);
+
+  // Portrait frames take the cut-down clip. Only valid at the 38% position
+  // the cut was taken for; re-evaluated if the device is rotated.
+  const [portrait, setPortrait] = useState(false);
+  useEffect(() => {
+    const el = frame.current;
+    if (!el || !position.startsWith('38%')) return;
+    const check = () => setPortrait(el.clientWidth / Math.max(el.clientHeight, 1) <= PORTRAIT_MAX);
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [position]);
 
   // Nothing decodes while the masthead is off screen.
   useEffect(() => {
@@ -165,7 +187,7 @@ export function HeroFilm({ position = '48% 50%' }: { position?: string }) {
           muted
           playsInline
           preload="auto"
-          src={FILM}
+          src={portrait ? FILM_PORTRAIT : FILM}
           poster={POSTER}
           onLoadedData={() => setReady(true)}
           onTimeUpdate={onTimeUpdate}

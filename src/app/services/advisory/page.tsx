@@ -89,7 +89,7 @@ export default function AdvisoryPage() {
               </Reveal>
               <h2
                 id="adv-intro"
-                className="font-display text-2xl sm:text-3xl mt-4 max-w-[26ch] text-[var(--ivory)] font-light leading-snug"
+                className="intro-title mt-eyebrow max-w-[26ch] text-[var(--ivory)]"
               >
                 Executive decision-making, supported rather than substituted.
               </h2>
@@ -113,7 +113,7 @@ export default function AdvisoryPage() {
                   </p>
                   <footer className="mt-4 flex items-center gap-3">
                     <span aria-hidden className="block h-px w-8 bg-[var(--brass)]" />
-                    <span className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">SOFISAM FZCO</span>
+                    <span className="t-label text-[var(--gold)]">SOFISAM FZCO</span>
                   </footer>
                 </blockquote>
               </Reveal>
@@ -154,7 +154,7 @@ export default function AdvisoryPage() {
 
               <h2
                 id="adv-governance"
-                className="t-h2 mt-eyebrow text-[var(--ivory)] font-light leading-[1.08]"
+                className="t-h2 mt-eyebrow text-[var(--ivory)]"
               >
                 <MaskedLines lines={['Governance is a working', 'system, not a document.']} />
               </h2>
@@ -169,7 +169,7 @@ export default function AdvisoryPage() {
             <dl className="mt-10 grid gap-x-[var(--gap)] md:col-span-7 md:row-start-2 md:mt-0 lg:mt-10 lg:grid-cols-2 2xl:col-span-8">
               {governanceNotes.map((g, i) => (
                 <Reveal key={g.t} delay={i * 0.06} className="border-t border-[var(--line)] py-5 lg:py-6">
-                  <dt className="text-xs uppercase tracking-wider text-[var(--gold)] font-mono font-medium">
+                  <dt className="t-label text-[var(--gold)]">
                     <span aria-hidden className="text-stone">{String(i + 1).padStart(2, '0')} / </span>
                     {g.t}
                   </dt>
@@ -204,7 +204,7 @@ export default function AdvisoryPage() {
               id="adv-governance-caption"
               className="mt-4 sm:max-w-[26rem] md:col-span-5 md:col-start-8 md:row-start-3 md:max-w-none 2xl:col-span-4 2xl:col-start-9"
             >
-              <span className="block text-xs uppercase tracking-widest text-[var(--gold)] font-mono">
+              <span className="block t-label text-[var(--gold)]">
                 Governance Structure
               </span>
               <span className="mt-1 block text-sm font-light text-[var(--ivory-2)]">
@@ -252,13 +252,13 @@ export default function AdvisoryPage() {
 
               <Reveal delay={0.18}>
                 <div className="mt-8 border-t border-[var(--line)] pt-6">
-                  <span className="text-xs uppercase tracking-widest text-[var(--gold)] font-mono">
+                  <span className="t-label text-[var(--gold)]">
                     Principal Executive Standard
                   </span>
                   <p className="mt-1 font-display text-2xl text-[var(--ivory)] font-light">
                     Confidential Strategic Advisory
                   </p>
-                  <span className="mt-3 block text-xs font-mono text-stone">
+                  <span className="mt-3 block text-xs text-stone">
                     Dubai Multi Commodities Centre
                   </span>
                 </div>

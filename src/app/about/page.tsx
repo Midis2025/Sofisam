@@ -90,7 +90,7 @@ export default function AboutPage() {
 
           <div className="mt-eyebrow grid gap-12 lg:grid-cols-12 lg:gap-16 lg:items-stretch">
             <div className="lg:col-span-7">
-              <h2 id="about-intro" className="t-h2 text-[var(--ivory)] font-light leading-[1.08]">
+              <h2 id="about-intro" className="t-h2 text-[var(--ivory)]">
                 <MaskedLines lines={['Uncompromised perspective,', 'built over decades.']} />
               </h2>
 
@@ -99,7 +99,7 @@ export default function AboutPage() {
                   <p className="font-display text-xl sm:text-2xl text-[var(--ivory)] font-light leading-snug">
                     &ldquo;{welcomeCopy.paragraphs[1]}&rdquo;
                   </p>
-                  <p className="mt-4 text-xs uppercase tracking-widest text-[var(--gold)] font-medium">
+                  <p className="mt-4 t-label text-[var(--gold)]">
                     Corporate Foundation Statement
                   </p>
                 </blockquote>
@@ -119,7 +119,7 @@ export default function AboutPage() {
                 <dl className="grid gap-4 sm:grid-cols-2">
                   {credentialsList.map((c) => (
                     <div key={c.label} className="p-4 rounded-[var(--r-md)] border border-[var(--line-soft)] bg-[var(--plate)]">
-                      <dt className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono">
+                      <dt className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)]">
                         {c.label}
                       </dt>
                       <dd className="mt-1 text-sm font-medium text-[var(--ivory)]">
@@ -144,7 +144,7 @@ export default function AboutPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white z-10">
-                    <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                    <span className="t-label text-[#e8c89b]">
                       Institutional Rigour
                     </span>
                     <p className="mt-1 text-sm text-white/95 font-light">
@@ -169,7 +169,7 @@ export default function AboutPage() {
             name="city-blue-night"
             alt="Illuminated towers of the Dubai financial district at night"
             decorative
-            sizes="100vw"
+            sizes="(max-width: 767px) 200vw, 100vw"
             focal="50% 45%"
             className="h-full w-full object-cover"
           />
@@ -183,7 +183,7 @@ export default function AboutPage() {
 
             <h2
               id="about-international"
-              className="t-h2 mt-eyebrow text-white font-light leading-[1.08]"
+              className="t-h2 mt-eyebrow text-white"
             >
               <MaskedLines lines={['Relationships and partnerships', 'that span the globe.']} />
             </h2>
@@ -214,7 +214,7 @@ export default function AboutPage() {
 
               <h2
                 id="about-positioning"
-                className="t-h2 mt-eyebrow text-[var(--ivory)] font-light leading-[1.08]"
+                className="t-h2 mt-eyebrow text-[var(--ivory)]"
               >
                 <MaskedLines lines={['Where the decision', 'cannot be delegated.']} />
               </h2>
@@ -254,14 +254,14 @@ export default function AboutPage() {
                 <Picture
                   name="exec-courtyard-dusk"
                   alt="Modern glass corporate office courtyard in Dubai at dusk"
-                  sizes="(min-width:1024px) 50vw, 100vw"
+                  sizes="(min-width:1024px) 1200px, 100vw"
                   focal="50% 50%"
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 text-white z-10 flex items-center justify-between">
                   <div>
-                    <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                    <span className="t-label text-[#e8c89b]">
                       Confidential Dialogue
                     </span>
                     <p className="text-sm font-light text-white/95">
@@ -334,7 +334,7 @@ export default function AboutPage() {
                 <p className="t-label">Dubai — DMCC</p>
               </div>
 
-              <h2 id="about-dmcc" className="t-h2 mt-eyebrow text-[var(--ivory)] font-light leading-[1.08]">
+              <h2 id="about-dmcc" className="t-h2 mt-eyebrow text-[var(--ivory)]">
                 <MaskedLines lines={['World headquarters,', 'global reach.']} />
               </h2>
 
@@ -343,7 +343,7 @@ export default function AboutPage() {
               </p>
 
               <div className="mt-8 p-6 rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--plate)]">
-                <p className="text-xs uppercase tracking-wider text-[var(--stone)] font-mono">
+                <p className="text-xs uppercase tracking-wider text-[var(--stone)]">
                   Registered Address
                 </p>
                 <address className="mt-2 not-italic text-sm text-[var(--ivory)] font-medium leading-relaxed">
@@ -375,7 +375,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 text-white z-10 flex items-center justify-between">
                   <div>
-                    <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                    <span className="t-label text-[#e8c89b]">
                       World Headquarters
                     </span>
                     <p className="text-sm font-light text-white/95">

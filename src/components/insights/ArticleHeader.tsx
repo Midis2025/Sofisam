@@ -79,7 +79,7 @@ export function ArticleHeader({ insight }: { insight: Insight }) {
           <motion.div className="min-w-0 lg:col-span-5 lg:pb-[0.4rem]" {...fade(0.42, 14)}>
             <p className="t-lead max-w-[42ch] text-sage">{insight.standfirst}</p>
 
-            <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[var(--line-soft)] pt-5 font-mono text-xs uppercase tracking-wider text-[var(--stone)]">
+            <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[var(--line-soft)] pt-5 text-xs uppercase tracking-wider text-[var(--stone)]">
               <time dateTime={insight.isoDate} className="font-medium text-[var(--gold)]">
                 {insight.date}
               </time>

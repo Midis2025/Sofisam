@@ -94,10 +94,10 @@ export function ProcessNarrative() {
                   type="button"
                   onClick={() => setActive(i)}
                   onMouseEnter={() => setActive(i)}
-                  className={`text-left group relative z-10 p-5 rounded-[var(--r-md)] transition-all duration-300 focus:outline-none ${
+                  className={`flex flex-col text-left group relative z-10 p-5 rounded-[var(--r-md)] transition-all duration-300 ${
                     isCurrent
                       ? 'bg-[var(--plate)] shadow-[var(--shadow-plate)] border border-[var(--line-strong)]'
-                      : 'hover:bg-[var(--plate)]/50 border border-[var(--line-soft)] bg-transparent'
+                      : 'hover:bg-plate/50 border border-[var(--line-soft)] bg-transparent'
                   }`}
                 >
                   <div className="flex items-center justify-between border-b border-[var(--line-soft)] pb-2.5">
@@ -138,16 +138,16 @@ export function ProcessNarrative() {
           <div className="lg:col-span-5 flex flex-col justify-between p-10 rounded-[var(--r-lg)] border border-[var(--line)] bg-[var(--plate)] shadow-[var(--shadow-plate)]">
             <div>
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-[var(--line)] pb-4">
-                <span className="t-label text-[var(--brass)]">
+                <span className="t-label text-gold">
                   Advisory Framework Stage
                 </span>
                 <span className="text-xs text-[var(--stone)]">Progressive Sequence</span>
               </div>
 
-              <h3 className="mt-6 font-display text-3xl text-[var(--ivory)] font-light">
+              <h3 className="t-h3 mt-6 text-[var(--ivory)]">
                 {steps[active].title}
               </h3>
-              <p className="mt-2 text-xs uppercase tracking-widest text-[var(--gold)] font-medium">
+              <p className="mt-2 t-label text-[var(--gold)]">
                 {steps[active].tagline}
               </p>
 
@@ -158,7 +158,7 @@ export function ProcessNarrative() {
 
             <div className="mt-10 pt-6 border-t border-[var(--line)] flex items-center justify-between text-xs text-[var(--stone)]">
               <span>Executive Advisory Framework</span>
-              <span className="text-[var(--brass)] font-mono font-semibold">SOFISAM FZCO</span>
+              <span className="text-gold font-semibold">SOFISAM FZCO</span>
             </div>
           </div>
 
@@ -188,10 +188,10 @@ export function ProcessNarrative() {
                     />
                     <div className="absolute inset-x-0 bottom-0 p-8 text-white z-10 flex items-end justify-between">
                       <div>
-                        <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                        <span className="t-label text-[#e8c89b]">
                           {s.tagline}
                         </span>
-                        <h4 className="mt-1 font-display text-2xl text-white font-light">
+                        <h4 className="t-card mt-1 text-white">
                           {s.title}
                         </h4>
                       </div>

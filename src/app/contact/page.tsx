@@ -37,7 +37,7 @@ export default function ContactPage() {
 
               <h1
                 id="contact-heading"
-                className="t-h1 mt-eyebrow text-[var(--ivory)] font-light leading-[1.06]"
+                className="t-h1 mt-eyebrow text-[var(--ivory)]"
               >
                 <MaskedLines lines={['Start a confidential', 'conversation.']} />
               </h1>
@@ -58,7 +58,7 @@ export default function ContactPage() {
                     <Mail className="h-4 w-4" />
                   </span>
                   <div>
-                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono font-medium">
+                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-medium">
                       Confidential Inquiries
                     </span>
                     <p className="text-sm font-medium text-[var(--ivory)] mt-0.5 group-hover:text-[var(--gold)] transition-colors">
@@ -76,7 +76,7 @@ export default function ContactPage() {
                     <Phone className="h-4 w-4" />
                   </span>
                   <div>
-                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono font-medium">
+                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-medium">
                       Direct Advisory Line
                     </span>
                     <p className="text-sm font-medium text-[var(--ivory)] mt-0.5 group-hover:text-[var(--gold)] transition-colors">
@@ -86,12 +86,12 @@ export default function ContactPage() {
                 </a>
 
                 {/* Headquarters Location Card */}
-                <div className="flex items-start gap-4 p-5 rounded-[var(--r-md)] border border-[var(--line-soft)] bg-[var(--plate)]/60">
+                <div className="flex items-start gap-4 p-5 rounded-[var(--r-md)] border border-[var(--line-soft)] bg-plate/60">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--line-soft)] text-[var(--brass)]">
                     <MapPin className="h-4 w-4" />
                   </span>
                   <div>
-                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono font-medium">
+                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-medium">
                       World Headquarters · DMCC
                     </span>
                     <address className="not-italic text-xs text-[var(--ivory-2)] mt-1 leading-relaxed">
@@ -117,14 +117,14 @@ export default function ContactPage() {
                 <div className="rounded-[var(--r-lg)] border border-[var(--line)] bg-[var(--plate)] p-8 sm:p-12 shadow-[var(--shadow-plate)]">
                   <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b border-[var(--line)] pb-5">
                     <div>
-                      <h2 className="font-display text-2xl text-[var(--ivory)] font-light">
+                      <h2 className="t-card text-[var(--ivory)]">
                         Send a Confidential Message
                       </h2>
                       <p className="text-xs text-[var(--sage)] mt-1">
                         Outline your advisory requirement or mandate parameters.
                       </p>
                     </div>
-                    <span className="text-xs font-mono font-semibold uppercase text-[var(--brass)]">
+                    <span className="t-label text-gold">
                       SOFISAM
                     </span>
                   </div>
@@ -166,7 +166,7 @@ export default function ContactPage() {
                     { k: 'Email', v: contact.email, href: `mailto:${contact.email}` },
                   ].map((row) => (
                     <div key={row.k} className="py-3.5 flex items-baseline justify-between gap-4">
-                      <dt className="text-xs uppercase tracking-wider text-[var(--stone)] font-mono">{row.k}</dt>
+                      <dt className="text-xs uppercase tracking-wider text-[var(--stone)]">{row.k}</dt>
                       <dd className="text-xs font-medium text-[var(--ivory)] text-right">
                         {row.href ? (
                           <a href={row.href} className="hover:text-[var(--gold)] transition-colors">

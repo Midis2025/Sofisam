@@ -121,11 +121,11 @@ export default function StructuringPage() {
             {/* Content (Left Column on Desktop, First on Mobile) */}
             <div className="lg:col-span-7 order-1">
               <Reveal>
-                <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-[var(--brass)] font-mono font-medium">
+                <div className="flex items-center gap-2 t-label text-gold">
                   <Layers className="h-3.5 w-3.5" />
                   <span>The Order of Decisions</span>
                 </div>
-                <h3 className="font-display text-3xl sm:text-4xl mt-3 text-[var(--ivory)] font-light">
+                <h3 className="t-h3 mt-3 text-[var(--ivory)]">
                   Intent Governs Form
                 </h3>
                 <p className="t-body mt-4 text-[var(--sage)] leading-relaxed">
@@ -137,7 +137,7 @@ export default function StructuringPage() {
                 {layers.map((l, i) => (
                   <Reveal as="li" key={l.t} delay={i * 0.06}>
                     <div className="py-4 grid items-baseline sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-6">
-                      <span className="text-xs font-mono font-bold uppercase tracking-wider text-[var(--gold)]">{l.t}</span>
+                      <span className="t-label text-[var(--gold)]">{l.t}</span>
                       <span className="text-sm text-[var(--ivory-2)] leading-relaxed">{l.d}</span>
                     </div>
                   </Reveal>
@@ -159,7 +159,7 @@ export default function StructuringPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6 text-white z-10">
-                  <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                  <span className="t-label text-[#e8c89b]">
                     Structured Precision
                   </span>
                   <p className="text-sm font-light text-white/95 mt-1">
@@ -189,7 +189,7 @@ export default function StructuringPage() {
                 as="li"
                 key={t.n}
                 delay={i * 0.05}
-                className="group py-8 sm:py-10 transition-colors duration-300 hover:bg-[var(--plate)]/40 px-4 -mx-4 rounded-[var(--r-md)]"
+                className="group py-8 sm:py-10 transition-colors duration-300 hover:bg-plate/40 px-4 -mx-4 rounded-[var(--r-md)]"
               >
                 <div className="grid gap-6 md:grid-cols-12 md:gap-10 items-baseline">
                   <div className="md:col-span-2">
@@ -198,7 +198,7 @@ export default function StructuringPage() {
                     </span>
                   </div>
                   <div className="md:col-span-5">
-                    <h3 className="font-display text-xl sm:text-2xl text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors font-light leading-snug">
+                    <h3 className="t-card text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors">
                       {t.t}
                     </h3>
                   </div>
@@ -240,7 +240,7 @@ export default function StructuringPage() {
               </p>
 
               <div className="mt-8 pt-6 border-t border-[var(--line)]">
-                <span className="text-xs uppercase tracking-wider text-[var(--brass)] font-semibold">
+                <span className="t-label text-gold">
                   Principal Executive Standard · DMCC Dubai
                 </span>
               </div>
@@ -259,7 +259,7 @@ export default function StructuringPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-8 text-white z-10 flex items-end justify-between">
                   <div>
-                    <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+                    <span className="t-label text-[#e8c89b]">
                       Mandates &amp; Investments
                     </span>
                     <p className="mt-1 font-display text-xl text-white font-light">
@@ -280,7 +280,7 @@ export default function StructuringPage() {
             name="structure-grid"
             alt=""
             decorative
-            sizes="100vw"
+            sizes="(max-width: 767px) 200vw, 100vw"
             focal="50% 50%"
             className="h-full w-full object-cover"
           />
@@ -292,7 +292,7 @@ export default function StructuringPage() {
           </div>
           <h2
             id="st-precision"
-            className="t-h2 text-white font-light leading-[1.08] mt-eyebrow"
+            className="t-h2 text-white mt-eyebrow"
           >
             <MaskedLines lines={['Novelty is rarely a', 'virtue in a structure.']} />
           </h2>

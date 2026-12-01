@@ -86,7 +86,7 @@ export function InsightsEditorial() {
                     {featured.category}
                   </span>
                   <span className="text-[var(--line-strong)]">·</span>
-                  <time dateTime={featured.isoDate} className="text-[var(--stone)] font-mono">
+                  <time dateTime={featured.isoDate} className="text-[var(--stone)]">
                     {featured.date}
                   </time>
                   <span className="text-[var(--line-strong)]">·</span>
@@ -96,7 +96,7 @@ export function InsightsEditorial() {
                   </span>
                 </div>
 
-                <h3 className="mt-3.5 font-display text-2xl sm:text-3xl font-light text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors leading-snug">
+                <h3 className="t-h3 mt-3.5 text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors">
                   <Link href={`/insights/${featured.slug}`}>
                     {featured.title}
                   </Link>
@@ -146,7 +146,7 @@ export function InsightsEditorial() {
 
                 <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                   <div>
-                    <div className="flex items-center gap-2 text-xs text-[var(--stone)] font-mono">
+                    <div className="flex items-center gap-2 text-xs text-[var(--stone)]">
                       <span className="text-[var(--gold)] font-semibold uppercase hidden sm:inline">{item.category}</span>
                       <span className="hidden sm:inline">·</span>
                       <time dateTime={item.isoDate}>{item.date}</time>

@@ -238,7 +238,7 @@ export function EnquiryModal() {
             exit={reduce ? { opacity: 0 } : { opacity: 0, y: 12 }}
             transition={{ duration: 0.28, ease: 'easeOut' }}
             onClick={(e) => e.stopPropagation()}
-            className="relative z-10 w-full max-w-[940px] max-h-[92vh] overflow-y-auto rounded-[var(--r-md)] border border-[var(--line)] bg-[#FAF7F2] text-[var(--ivory)] shadow-2xl transition-all"
+            className="relative z-10 w-full max-w-[940px] max-h-[92vh] overflow-y-auto rounded-[var(--r-md)] border border-[var(--line)] bg-[#FAF7F2] dark:bg-[var(--plate)] text-[var(--ivory)] shadow-2xl transition-all"
           >
             {/* Close Button */}
             <button
@@ -246,7 +246,7 @@ export function EnquiryModal() {
               type="button"
               onClick={handleClose}
               aria-label="Close enquiry modal"
-              className="absolute top-4 right-4 z-20 flex h-9 w-9 items-center justify-center rounded-sm border border-[var(--line)] bg-[#FAF7F2] text-[var(--stone)] hover:text-[var(--ivory)] hover:border-[var(--line-strong)] transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[var(--brass)]"
+              className="absolute top-4 right-4 z-20 flex h-9 w-9 items-center justify-center rounded-sm border border-[var(--line)] bg-[#FAF7F2] dark:bg-[var(--plate)] text-[var(--stone)] hover:text-[var(--ivory)] hover:border-[var(--line-strong)] transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[var(--brass)]"
             >
               <X className="h-4 w-4" />
             </button>
@@ -258,11 +258,11 @@ export function EnquiryModal() {
                   <CheckCircle2 className="h-6 w-6 text-[var(--brass)]" />
                 </div>
 
-                <p className="text-xs font-mono font-semibold uppercase tracking-[0.2em] text-[var(--brass)]">
+                <p className="t-label text-gold">
                   ENQUIRY RECEIVED
                 </p>
 
-                <h3 className="mt-3 font-display text-2xl sm:text-3xl font-light text-[var(--ivory)]">
+                <h3 className="t-h3 mt-3 text-[var(--ivory)]">
                   Thank you for contacting SOFISAM.
                 </h3>
 
@@ -283,20 +283,20 @@ export function EnquiryModal() {
               /* Two-Column Desktop Layout (Stack on Mobile) */
               <div className="grid md:grid-cols-12 items-stretch">
                 {/* LEFT SIDE: Brand, Context, Scope */}
-                <div className="md:col-span-5 bg-[#F4EFE6] border-b md:border-b-0 md:border-r border-[var(--line)] p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+                <div className="md:col-span-5 bg-[#F4EFE6] dark:bg-[var(--char)] border-b md:border-b-0 md:border-r border-[var(--line)] p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
                   <div>
                     {/* Small SOFISAM logo */}
                     <div className="mb-8">
                       <Logo alt="SOFISAM FZCO" className="h-7 w-auto" />
                     </div>
 
-                    <p className="text-[0.6875rem] font-mono font-semibold uppercase tracking-[0.2em] text-[var(--brass)]">
+                    <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.2em] text-gold">
                       PRIVATE ENQUIRY
                     </p>
 
                     <h2
                       id="enquiry-modal-title"
-                      className="mt-3 font-display text-2xl sm:text-3xl text-[var(--ivory)] font-light leading-snug"
+                      className="t-h3 mt-3 text-[var(--ivory)]"
                     >
                       Let&apos;s discuss your next strategic move.
                     </h2>
@@ -312,7 +312,7 @@ export function EnquiryModal() {
 
                   {/* Bottom Reach Marker */}
                   <div className="mt-8 pt-6 border-t border-[var(--line)]">
-                    <p className="text-[0.625rem] font-mono tracking-widest text-[var(--stone)] uppercase leading-relaxed">
+                    <p className="text-[0.625rem] tracking-widest text-[var(--stone)] uppercase leading-relaxed">
                       DUBAI · MIDDLE EAST · EUROPE · ASIA · AMERICAS
                     </p>
                   </div>
@@ -326,9 +326,9 @@ export function EnquiryModal() {
                       <div>
                         <label
                           htmlFor="enquiry-name"
-                          className="block text-xs font-mono uppercase tracking-wider text-[var(--stone)] mb-1.5"
+                          className="block text-xs uppercase tracking-wider text-[var(--stone)] mb-1.5"
                         >
-                          Full Name <span className="text-[var(--brass)]">*</span>
+                          Full Name <span aria-hidden className="text-gold">*</span>
                         </label>
                         <input
                           ref={nameInputRef}
@@ -343,7 +343,7 @@ export function EnquiryModal() {
                           }}
                           onBlur={() => handleBlur('fullName')}
                           placeholder="Your Name"
-                          className={`w-full min-h-[48px] rounded-none border bg-white px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-[var(--stone)]/60 transition-colors focus:outline-none ${
+                          className={`w-full min-h-[48px] rounded-none border bg-white dark:bg-[var(--void)] px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-stone/60 transition-colors focus:outline-none ${
                             touched.fullName && errors.fullName
                               ? 'border-red-500 focus:border-red-600'
                               : 'border-[var(--line)] focus:border-[var(--brass)]'
@@ -357,7 +357,7 @@ export function EnquiryModal() {
                       <div>
                         <label
                           htmlFor="enquiry-company"
-                          className="block text-xs font-mono uppercase tracking-wider text-[var(--stone)] mb-1.5"
+                          className="block text-xs uppercase tracking-wider text-[var(--stone)] mb-1.5"
                         >
                           Company / Organisation
                         </label>
@@ -368,7 +368,7 @@ export function EnquiryModal() {
                           value={company}
                           onChange={(e) => setCompany(e.target.value)}
                           placeholder="Organisation Name"
-                          className="w-full min-h-[48px] rounded-none border border-[var(--line)] bg-white px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-[var(--stone)]/60 transition-colors focus:border-[var(--brass)] focus:outline-none"
+                          className="w-full min-h-[48px] rounded-none border border-[var(--line)] bg-white dark:bg-[var(--void)] px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-stone/60 transition-colors focus:border-[var(--brass)] focus:outline-none"
                         />
                       </div>
                     </div>
@@ -378,9 +378,9 @@ export function EnquiryModal() {
                       <div>
                         <label
                           htmlFor="enquiry-email"
-                          className="block text-xs font-mono uppercase tracking-wider text-[var(--stone)] mb-1.5"
+                          className="block text-xs uppercase tracking-wider text-[var(--stone)] mb-1.5"
                         >
-                          Business Email <span className="text-[var(--brass)]">*</span>
+                          Business Email <span aria-hidden className="text-gold">*</span>
                         </label>
                         <input
                           id="enquiry-email"
@@ -394,7 +394,7 @@ export function EnquiryModal() {
                           }}
                           onBlur={() => handleBlur('email')}
                           placeholder="name@company.com"
-                          className={`w-full min-h-[48px] rounded-none border bg-white px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-[var(--stone)]/60 transition-colors focus:outline-none ${
+                          className={`w-full min-h-[48px] rounded-none border bg-white dark:bg-[var(--void)] px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-stone/60 transition-colors focus:outline-none ${
                             touched.email && errors.email
                               ? 'border-red-500 focus:border-red-600'
                               : 'border-[var(--line)] focus:border-[var(--brass)]'
@@ -408,7 +408,7 @@ export function EnquiryModal() {
                       <div>
                         <label
                           htmlFor="enquiry-phone"
-                          className="block text-xs font-mono uppercase tracking-wider text-[var(--stone)] mb-1.5"
+                          className="block text-xs uppercase tracking-wider text-[var(--stone)] mb-1.5"
                         >
                           Phone Number
                         </label>
@@ -419,7 +419,7 @@ export function EnquiryModal() {
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           placeholder="+971..."
-                          className="w-full min-h-[48px] rounded-none border border-[var(--line)] bg-white px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-[var(--stone)]/60 transition-colors focus:border-[var(--brass)] focus:outline-none"
+                          className="w-full min-h-[48px] rounded-none border border-[var(--line)] bg-white dark:bg-[var(--void)] px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-stone/60 transition-colors focus:border-[var(--brass)] focus:outline-none"
                         />
                       </div>
                     </div>
@@ -428,9 +428,9 @@ export function EnquiryModal() {
                     <div>
                       <label
                         htmlFor="enquiry-area"
-                        className="block text-xs font-mono uppercase tracking-wider text-[var(--stone)] mb-1.5"
+                        className="block text-xs uppercase tracking-wider text-[var(--stone)] mb-1.5"
                       >
-                        Area of Interest <span className="text-[var(--brass)]">*</span>
+                        Area of Interest <span aria-hidden className="text-gold">*</span>
                       </label>
                       <div className="relative">
                         <select
@@ -443,7 +443,7 @@ export function EnquiryModal() {
                             if (errors.areaOfInterest) validate();
                           }}
                           onBlur={() => handleBlur('areaOfInterest')}
-                          className="w-full min-h-[48px] appearance-none rounded-none border border-[var(--line)] bg-white px-3.5 py-2.5 pr-10 text-sm text-[var(--ivory)] transition-colors focus:border-[var(--brass)] focus:outline-none cursor-pointer"
+                          className="w-full min-h-[48px] appearance-none rounded-none border border-[var(--line)] bg-white dark:bg-[var(--void)] px-3.5 py-2.5 pr-10 text-sm text-[var(--ivory)] transition-colors focus:border-[var(--brass)] focus:outline-none cursor-pointer"
                         >
                           {AREAS_OF_INTEREST.map((opt) => (
                             <option key={opt} value={opt} className="py-1">
@@ -466,10 +466,10 @@ export function EnquiryModal() {
                     <div>
                       <label
                         htmlFor="enquiry-requirement"
-                        className="block text-xs font-mono uppercase tracking-wider text-[var(--stone)] mb-1.5"
+                        className="block text-xs uppercase tracking-wider text-[var(--stone)] mb-1.5"
                       >
                         Briefly tell us about your requirement{' '}
-                        <span className="text-[var(--brass)]">*</span>
+                        <span aria-hidden className="text-gold">*</span>
                       </label>
                       <textarea
                         id="enquiry-requirement"
@@ -483,7 +483,7 @@ export function EnquiryModal() {
                         }}
                         onBlur={() => handleBlur('requirement')}
                         placeholder="Please outline the nature of your mandate, context, or advisory requirements..."
-                        className={`w-full rounded-none border bg-white px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-[var(--stone)]/60 transition-colors resize-none focus:outline-none ${
+                        className={`w-full rounded-none border bg-white dark:bg-[var(--void)] px-3.5 py-2.5 text-sm text-[var(--ivory)] placeholder-stone/60 transition-colors resize-none focus:outline-none ${
                           touched.requirement && errors.requirement
                             ? 'border-red-500 focus:border-red-600'
                             : 'border-[var(--line)] focus:border-[var(--brass)]'

@@ -113,7 +113,8 @@
     --deep-hi: #191920;
     /* A solid plate: the deepest ground in the dark theme, white paper in
        the light one. */
-    --plate: rgb(19 19 22);
+    --plate-rgb: 19 19 22;
+    --plate: rgb(var(--plate-rgb));
     --chip-bg: rgba(255, 255, 255, 0.03);
     /* A round control's rim and drop. */
     --control-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.16);
@@ -225,7 +226,8 @@
     --g-smoke: rgba(251, 249, 245, 0.82);
     --g-smoke-hi: rgba(251, 249, 245, 0.94);
     --deep-hi: #fdfcf9;
-    --plate: #fbf9f5;
+    --plate-rgb: 251 249 245; /* #FBF9F5 */
+    --plate: rgb(var(--plate-rgb));
     --chip-bg: rgba(251, 249, 245, 0.6);
     --control-shadow: 0 1px 2px rgba(40, 30, 15, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.85);
 
@@ -1609,25 +1611,6 @@
 }
 
 /* ============================================================
-   PRELOADER
-   ------------------------------------------------------------
-   The curtain is painted by the document itself so there is no
-   frame of unveiled page before hydration.
-   ============================================================ */
-
-html[data-preload='pending'] body {
-  overflow: hidden;
-}
-
-html[data-preload='pending'] [data-preloader] {
-  opacity: 1;
-}
-
-html.preload-timeout [data-preloader] {
-  display: none;
-}
-
-/* ============================================================
    THEME
    ------------------------------------------------------------
    The palette itself lives in the base layer. What follows is
@@ -1658,6 +1641,10 @@ html.theme-switching *::after {
   position: relative;
   display: inline-block;
   line-height: 0;
+  /* The artwork carries 61px of transparent margin on its left (of 834).
+     Drawn back by exactly that share of its own width, so the mark's edge
+     sits on the page grid at every size it is set. */
+  transform: translateX(-7.3%);
 }
 
 .logo-swap > img {

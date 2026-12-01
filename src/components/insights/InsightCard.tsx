@@ -39,20 +39,20 @@ export function InsightCard({ item, delay = 0, media }: InsightCardProps) {
             className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-          <span className="absolute bottom-3 left-3 text-xs uppercase tracking-wider text-white bg-black/40 backdrop-blur-sm px-2.5 py-0.5 rounded font-mono">
+          <span className="absolute bottom-3 left-3 text-xs uppercase tracking-wider text-white bg-black/40 backdrop-blur-sm px-2.5 py-0.5 rounded">
             {item.category}
           </span>
         </div>
 
         <div className="flex flex-1 flex-col justify-between p-7 sm:p-8">
           <div>
-            <div className="flex items-center gap-2.5 text-xs text-[var(--stone)] font-mono">
+            <div className="flex items-center gap-2.5 text-xs text-[var(--stone)]">
               <time dateTime={item.isoDate}>{item.date}</time>
               <span>·</span>
               <span>{item.readingTime}</span>
             </div>
 
-            <h3 className="mt-3.5 font-display text-2xl text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors font-light leading-snug">
+            <h3 className="t-card mt-3.5 text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors">
               {item.title}
             </h3>
 
@@ -63,7 +63,7 @@ export function InsightCard({ item, delay = 0, media }: InsightCardProps) {
 
           <div className="mt-6 pt-4 border-t border-[var(--line)] flex items-center justify-between">
             <span className="text-xs text-[var(--stone)]">Advisory Commentary</span>
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--gold)] group-hover:translate-x-1 transition-transform">
+            <span className="inline-flex items-center gap-1.5 t-label text-[var(--gold)] group-hover:translate-x-1 transition-transform">
               <span>Read Piece</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </span>

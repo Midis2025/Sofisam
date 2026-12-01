@@ -91,7 +91,7 @@ export function Header() {
         ref={bar}
         className={`fixed inset-x-0 top-0 z-[100] transition-[background-color,backdrop-filter,border-color,box-shadow] duration-500 ease-premium ${toneClass} ${
           isGlass
-            ? 'border-b border-[var(--line-soft)] bg-[var(--void)]/90 shadow-[var(--shadow-header)] backdrop-blur-xl backdrop-saturate-150'
+            ? 'border-b border-[var(--line-soft)] bg-void/90 shadow-[var(--shadow-header)] backdrop-blur-xl backdrop-saturate-150'
             : 'border-b border-transparent bg-transparent'
         }`}
         onMouseLeave={handleDropdownLeave}
@@ -105,7 +105,7 @@ export function Header() {
           <Link
             href="/"
             aria-label="SOFISAM FZCO — Return to Homepage"
-            className="relative z-10 flex min-h-[2.5rem] shrink-0 items-center py-2 transition-opacity duration-300 hover:opacity-85 focus:outline-none"
+            className="relative z-10 flex min-h-[2.5rem] shrink-0 items-center py-2 transition-opacity duration-300 hover:opacity-85"
           >
             <Logo alt="SOFISAM FZCO" className="h-[2.25rem] w-auto sm:h-[2.55rem] lg:h-[2.85rem]" />
           </Link>
@@ -125,6 +125,15 @@ export function Header() {
                     key={item.href}
                     className="relative"
                     onMouseEnter={handleDropdownEnter}
+                    // Keyboard parity with the hover: the panel opens while focus
+                    // is inside it, closes when focus leaves, and Escape dismisses it.
+                    onFocus={handleDropdownEnter}
+                    onBlur={(e) => {
+                      if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setServicesDropdown(false);
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape') setServicesDropdown(false);
+                    }}
                   >
                     <Link
                       href={item.href}
@@ -189,7 +198,7 @@ export function Header() {
                                     href={`/services/${s.slug}`}
                                     onMouseEnter={() => setHoveredService(idx)}
                                     className={`group flex flex-col rounded-[var(--r-md)] p-3 transition-all duration-200 ${
-                                      isCur ? 'bg-[var(--void)]' : 'hover:bg-[var(--void)]/50'
+                                      isCur ? 'bg-[var(--void)]' : 'hover:bg-void/50'
                                     }`}
                                   >
                                     <div className="flex items-center justify-between">
@@ -287,7 +296,7 @@ export function Header() {
               aria-label="Open navigation menu"
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
-              className="group relative flex h-11 w-11 items-center justify-center rounded-full border border-[var(--line-strong)] bg-[var(--plate)]/80 text-[var(--ivory)] shadow-[var(--control-shadow)] backdrop-blur-md transition-colors duration-300 hover:border-[var(--brass)] hover:text-[var(--gold)]"
+              className="group relative flex h-11 w-11 items-center justify-center rounded-full border border-[var(--line-strong)] bg-plate/80 text-[var(--ivory)] shadow-[var(--control-shadow)] backdrop-blur-md transition-colors duration-300 hover:border-[var(--brass)] hover:text-[var(--gold)]"
             >
               <span className="flex w-4 flex-col items-end gap-[5px]">
                 <span className="block h-[1.5px] w-full bg-current transition-all duration-300" />

@@ -111,7 +111,7 @@ export default function StrategicConsultingPage() {
         }
       >
         <Reveal>
-          <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-[var(--gold)] font-medium">
+          <div className="flex items-center gap-2 t-label text-[var(--gold)]">
             <Shield className="h-3.5 w-3.5 text-[var(--brass)]" />
             <span>Unconflicted Strategic Advisory</span>
           </div>
@@ -143,7 +143,7 @@ export default function StrategicConsultingPage() {
                 as="li"
                 key={f.n}
                 delay={i * 0.05}
-                className="group py-8 sm:py-10 transition-colors duration-300 hover:bg-[var(--plate)]/40 px-4 -mx-4 rounded-[var(--r-md)]"
+                className="group py-8 sm:py-10 transition-colors duration-300 hover:bg-plate/40 px-4 -mx-4 rounded-[var(--r-md)]"
               >
                 <div className="grid gap-6 md:grid-cols-12 md:gap-10 items-baseline">
                   <div className="md:col-span-2 flex items-baseline">
@@ -152,7 +152,7 @@ export default function StrategicConsultingPage() {
                     </span>
                   </div>
                   <div className="md:col-span-5">
-                    <h3 className="font-display text-xl sm:text-2xl text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors font-light leading-snug">
+                    <h3 className="t-card text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors">
                       {f.q}
                     </h3>
                   </div>
@@ -179,7 +179,7 @@ export default function StrategicConsultingPage() {
             name="hero-video-poster"
             alt=""
             decorative
-            sizes="100vw"
+            sizes="(max-width: 767px) 200vw, 100vw"
             focal="50% 55%"
             className="h-full w-full object-cover"
           />
@@ -191,7 +191,7 @@ export default function StrategicConsultingPage() {
           </div>
           <h2
             id="sc-outlook"
-            className="t-h2 text-white font-light leading-[1.08] mt-eyebrow"
+            className="t-h2 text-white mt-eyebrow"
           >
             <MaskedLines lines={['Growth is published.', 'Durability is not.']} />
           </h2>
@@ -210,7 +210,7 @@ export default function StrategicConsultingPage() {
             <div className="kicker">
               <p className="t-label">Core Dimensions</p>
             </div>
-            <h2 id="sc-themes" className="mt-eyebrow t-h2 text-[var(--ivory)] font-light">
+            <h2 id="sc-themes" className="mt-eyebrow t-h2 text-[var(--ivory)]">
               How we work in strategic consulting.
             </h2>
           </div>
@@ -225,10 +225,10 @@ export default function StrategicConsultingPage() {
                 >
                   <div className="lg:col-span-6 lg:self-center order-1">
                     <Reveal>
-                      <span className="text-xs font-mono font-semibold text-[var(--brass)] uppercase">
+                      <span className="t-label text-gold">
                         Theme 0{i + 1} · {t.label}
                       </span>
-                      <h3 className="font-display text-2xl sm:text-3xl mt-3 text-[var(--ivory)] font-light leading-snug">
+                      <h3 className="t-h3 mt-3 text-[var(--ivory)]">
                         {t.title}
                       </h3>
                       <p className="t-body mt-4 text-[var(--sage)] leading-relaxed">

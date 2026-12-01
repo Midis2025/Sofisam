@@ -34,7 +34,7 @@ const hubs: Hub[] = [
 const [hq, ...centres] = hubs;
 
 const controlClass =
-  'flex h-10 w-10 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--plate)]/80 text-[var(--sage)] shadow-[var(--control-shadow)] backdrop-blur-md transition-colors duration-300 hover:border-[var(--line-gold)] hover:text-[var(--ivory)] disabled:pointer-events-none disabled:opacity-40 sm:h-11 sm:w-11';
+  'flex h-10 w-10 items-center justify-center rounded-full border border-[var(--line)] bg-plate/80 text-[var(--sage)] shadow-[var(--control-shadow)] backdrop-blur-md transition-colors duration-300 hover:border-[var(--line-gold)] hover:text-[var(--ivory)] disabled:pointer-events-none disabled:opacity-40 sm:h-11 sm:w-11';
 
 export function GlobalNetwork({ lead, note }: { lead: string; note: string }) {
   const reduce = useReducedMotion() ?? false;
@@ -167,7 +167,7 @@ export function GlobalNetwork({ lead, note }: { lead: string; note: string }) {
                 <span className="block font-display text-[clamp(1.5rem,2vw,1.875rem)] font-light leading-tight text-[var(--ivory)] transition-colors group-hover:text-[var(--gold)]">
                   {hq.name}
                 </span>
-                <span className="mt-1 block text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-[var(--brass)]">
+                <span className="mt-1 block text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-gold">
                   {hq.tier}
                 </span>
               </span>
@@ -277,7 +277,7 @@ export function GlobalNetwork({ lead, note }: { lead: string; note: string }) {
                     className="absolute inset-0 h-full w-full"
                   />
                 </div>
-                <div className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-[var(--plate)] via-[var(--plate)]/90 to-transparent px-5 pb-5 pt-12 text-center sm:px-8 sm:pb-8">
+                <div className="absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-[var(--plate)] via-plate/90 to-transparent px-5 pb-5 pt-12 text-center sm:px-8 sm:pb-8">
                   <p className="globe-label max-w-[44ch] t-small text-[var(--sage)]">
                     Headquartered in Dubai, with relationships across London, New York, Geneva, Riyadh, Abu
                     Dhabi, Singapore and Hong Kong.

@@ -25,7 +25,7 @@ export function RelatedInsights({ currentSlug }: { currentSlug: string }) {
           </div>
           <Link
             href="/insights"
-            className="text-xs font-semibold uppercase tracking-wider text-[var(--gold)] hover:underline"
+            className="t-label text-[var(--gold)] hover:underline"
           >
             All Articles →
           </Link>

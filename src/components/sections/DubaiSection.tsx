@@ -47,7 +47,7 @@ export function DubaiSection() {
               </p>
             </div>
 
-            <h2 className="mt-eyebrow t-h2 text-[var(--ivory)] font-light leading-[1.08]">
+            <h2 className="mt-eyebrow t-h2 text-[var(--ivory)]">
               <MaskedLines lines={['A world base chosen', 'for global reach.']} />
             </h2>
 
@@ -63,7 +63,7 @@ export function DubaiSection() {
             <dl className="mt-8 divide-y divide-[var(--line)] border-y border-[var(--line)]">
               {verifiedFacts.map((f) => (
                 <div key={f.label} className="py-3.5 flex items-baseline justify-between gap-4">
-                  <dt className="text-xs uppercase tracking-wider text-[var(--stone)] font-mono">
+                  <dt className="text-xs uppercase tracking-wider text-[var(--stone)]">
                     {f.label}
                   </dt>
                   <dd className="text-sm font-medium text-[var(--ivory)] text-right">
@@ -106,14 +106,14 @@ export function DubaiSection() {
               {/* Verified Location Stamp */}
               <div className="absolute top-5 right-5 bg-black/50 backdrop-blur-md px-3.5 py-1.5 rounded-[var(--r-sm)] border border-white/20 text-white flex items-center gap-2">
                 <MapPin className="h-3.5 w-3.5 text-[#e8c89b]" />
-                <span className="text-[0.6875rem] uppercase tracking-wider font-mono">
+                <span className="text-[0.6875rem] uppercase tracking-wider">
                   JLT, Dubai · 500001
                 </span>
               </div>
 
               <div className="absolute inset-x-0 bottom-0 p-8 flex items-end justify-between text-white z-10">
                 <div>
-                  <p className="text-xs uppercase tracking-widest text-[#e8c89b] font-medium">
+                  <p className="t-label text-[#e8c89b]">
                     World Headquarters
                   </p>
                   <p className="mt-1 font-display text-xl text-white font-light">
@@ -124,7 +124,7 @@ export function DubaiSection() {
                   </p>
                 </div>
                 <div className="text-right hidden sm:block">
-                  <span className="text-xs font-mono text-white/70">
+                  <span className="text-xs text-white/70">
                     SOFISAM FZCO
                   </span>
                 </div>

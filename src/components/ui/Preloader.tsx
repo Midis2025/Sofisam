@@ -1,24 +1,7 @@
-'use client';
-
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { useEffect, useState } from 'react';
-
-import { Logo } from '@/components/ui/Logo';
-
-const EASE = [0.16, 1, 0.3, 1] as const;
-
 /**
- * The opening sequence.
- *
- * A curtain in the theme's own ground carrying the wordmark, a gold rule that draws itself
- * across beneath it, and then a lift to reveal the page. It plays once per
- * browser session: an inline script in the document head sets
- * `data-preload="pending"` on <html> before first paint, and this component
- * clears it when the sequence finishes.
- *
- * The curtain is part of the server-rendered HTML, so there is never a frame
- * of unveiled page before hydration. On a return navigation within the session
- * the attribute is already `done` and the whole thing is skipped.
+ * The opening curtain has been retired: nothing is drawn over the page and
+ * scrolling is never held. The component stays as a no-op so the layout's
+ * slot and the head script keep a single, documented home.
  */
 export function Preloader() {
   return null;

@@ -38,13 +38,13 @@ const BASE_STYLES =
 
 const VARIANT_STYLES: Record<CanonicalVariant, Record<ButtonTone, string>> = {
   primary: {
-    auto: 'bg-[var(--ivory)] text-[var(--ink)] border border-[var(--brass)]/70 hover:bg-[var(--brass)] hover:text-white hover:border-[var(--brass)] shadow-sm rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
+    auto: 'bg-[var(--ivory)] text-[var(--ink)] border border-brass/70 hover:bg-[var(--brass)] hover:text-white hover:border-[var(--brass)] shadow-sm rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
     dark: 'bg-[#171717] text-[#F6F2EA] border border-[#C7A46A]/60 hover:bg-[#252528] hover:border-[#C7A46A] hover:text-white shadow-sm rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
     light:
       'bg-[#F6F2EA] text-[#171717] border border-[#C7A46A]/60 hover:bg-[#C7A46A] hover:text-white hover:border-[#C7A46A] shadow-sm rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
   },
   secondary: {
-    auto: 'bg-transparent text-[var(--ivory)] border border-[var(--line-strong)] hover:border-[var(--brass)] hover:text-[var(--gold)] hover:bg-[var(--brass)]/5 rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
+    auto: 'bg-transparent text-[var(--ivory)] border border-[var(--line-strong)] hover:border-[var(--brass)] hover:text-[var(--gold)] hover:bg-brass/5 rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
     dark: 'bg-transparent text-[#171717] border border-[#171717]/30 hover:border-[#171717] hover:bg-[#171717]/5 rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
     light:
       'bg-transparent text-white border border-white/40 hover:border-white hover:bg-white/10 rounded-[var(--r-sm)] uppercase tracking-[0.12em]',
@@ -56,7 +56,7 @@ const VARIANT_STYLES: Record<CanonicalVariant, Record<ButtonTone, string>> = {
       'bg-transparent text-white hover:text-[var(--gold)] uppercase tracking-[0.12em] p-0 min-h-0 border-none before:absolute before:-inset-x-1 before:-inset-y-3.5',
   },
   icon: {
-    auto: 'rounded-full border border-[var(--line-strong)] bg-[var(--plate)]/80 text-[var(--ivory)] hover:border-[var(--brass)] hover:text-[var(--gold)] hover:bg-[var(--plate)] shadow-sm',
+    auto: 'rounded-full border border-[var(--line-strong)] bg-plate/80 text-[var(--ivory)] hover:border-[var(--brass)] hover:text-[var(--gold)] hover:bg-[var(--plate)] shadow-sm',
     dark: 'rounded-full border border-[#171717]/20 bg-white/80 text-[#171717] hover:border-[#C7A46A] hover:text-[#C7A46A] hover:bg-white shadow-sm',
     light:
       'rounded-full border border-white/30 bg-white/10 text-white hover:border-white hover:bg-white/20 shadow-sm',

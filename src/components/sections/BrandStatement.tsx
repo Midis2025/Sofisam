@@ -123,14 +123,14 @@ export function BrandStatement() {
               />
               <div className="absolute inset-x-0 bottom-0 p-7 flex items-baseline justify-between text-white z-10">
                 <div>
-                  <span className="text-xs uppercase tracking-widest text-[#e8c89b] font-semibold">
+                  <span className="t-label text-[#e8c89b]">
                     Dubai Multi Commodities Centre
                   </span>
                   <p className="mt-1 font-display text-base text-white/95">
                     Strategic vantage point bridging global counterparties
                   </p>
                 </div>
-                <span className="text-xs text-white/70 hidden sm:block font-mono">
+                <span className="text-xs text-white/70 hidden sm:block">
                   {contact.address.locality}, UAE
                 </span>
               </div>

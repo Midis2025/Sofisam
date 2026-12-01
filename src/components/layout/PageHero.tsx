@@ -173,7 +173,7 @@ export function PageHero({
             <Picture
               name={image}
               alt={imageAlt}
-              sizes="(min-width: 1600px) 1600px, 100vw"
+              sizes="(min-width: 1600px) 1600px, (min-width: 768px) 100vw, 170vw"
               priority
               focal={focal}
               className="h-full w-full object-cover"

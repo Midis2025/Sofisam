@@ -136,12 +136,12 @@ export function OurWork() {
                   <span className="t-label text-[var(--gold)]">
                     Platform
                   </span>
-                  <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono">
+                  <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)]">
                     {featured.category}
                   </span>
                 </div>
 
-                <h3 className="mt-4 font-display text-2xl sm:text-3xl text-[var(--ivory)] font-light group-hover:text-[var(--gold)] transition-colors leading-snug">
+                <h3 className="t-h3 mt-4 text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors">
                   {featured.title}
                 </h3>
                 <p className="mt-3 t-body text-[var(--sage)] leading-relaxed">
@@ -151,7 +151,7 @@ export function OurWork() {
                 {/* Platform Highlights */}
                 <div className="mt-5 grid grid-cols-2 gap-4 py-3.5 border-y border-[var(--line)]">
                   <div>
-                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono block">
+                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] block">
                       Jurisdiction
                     </span>
                     <span className="text-xs text-[var(--ivory)] font-medium mt-0.5 block">
@@ -159,7 +159,7 @@ export function OurWork() {
                     </span>
                   </div>
                   <div>
-                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] font-mono block">
+                    <span className="text-[0.6875rem] uppercase tracking-wider text-[var(--stone)] block">
                       Strategic Hub
                     </span>
                     <span className="text-xs text-[var(--ivory)] font-medium mt-0.5 block">
@@ -192,7 +192,7 @@ export function OurWork() {
                 aria-hidden
                 className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent lg:hidden"
               />
-              <div className="absolute top-4 right-4 hidden lg:flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1 rounded-[var(--r-sm)] border border-white/20 text-white text-[0.6875rem] font-mono uppercase tracking-wider">
+              <div className="absolute top-4 right-4 hidden lg:flex items-center gap-2 bg-black/50 backdrop-blur-md px-3 py-1 rounded-[var(--r-sm)] border border-white/20 text-white text-[0.6875rem] uppercase tracking-wider">
                 <span>JLT, Dubai · 500001</span>
               </div>
             </div>

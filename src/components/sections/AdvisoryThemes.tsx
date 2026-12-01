@@ -31,7 +31,7 @@ export function AdvisoryThemes({ themes }: { themes: ServiceTheme[] }) {
               className="border-b border-[var(--line)]"
             >
               <div className="grid grid-cols-[2.75rem_minmax(0,1fr)] gap-x-4 py-[clamp(1.5rem,2.6vw,2.25rem)] sm:grid-cols-[4rem_minmax(0,1fr)] md:grid-cols-[4.5rem_minmax(0,5fr)_minmax(0,6fr)] md:gap-x-[var(--gap)] lg:grid-cols-[6rem_minmax(0,5fr)_minmax(0,6fr)]">
-                <span aria-hidden className="pt-[0.15em] font-mono text-sm text-gold tabular-nums">
+                <span aria-hidden className="pt-[0.15em] text-sm text-gold tabular-nums">
                   {String(i + 1).padStart(2, '0')}
                 </span>
                 <div>

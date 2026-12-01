@@ -55,6 +55,7 @@ const config: Config = {
           deep: c('gold-deep'),
         },
         brass: c('brass'),
+        plate: c('plate'),
         sage: c('sage'),
         stone: c('stone'),
       },

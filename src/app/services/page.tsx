@@ -81,14 +81,14 @@ export default function ServicesPage() {
                     </span>
                     <ArrowUpRight className="h-4 w-4 text-[var(--stone)] group-hover:text-[var(--gold)] transition-colors" />
                   </div>
-                  <h3 className="mt-4 font-display text-2xl text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors font-light">
+                  <h3 className="t-card mt-4 text-[var(--ivory)] group-hover:text-[var(--gold)] transition-colors">
                     {s.title}
                   </h3>
                   <p className="mt-2 text-xs text-[var(--sage)] leading-relaxed">
                     {s.navDescription}
                   </p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-[var(--line-soft)] text-xs font-semibold uppercase tracking-wider text-[var(--gold)]">
+                <div className="mt-6 pt-4 border-t border-[var(--line-soft)] t-label text-[var(--gold)]">
                   Explore Practice →
                 </div>
               </Link>
@@ -125,14 +125,14 @@ export default function ServicesPage() {
                       <div>
                         <div className="flex items-center justify-between">
                           <Icon className="h-5 w-5 text-[var(--brass)]" />
-                          <span className="text-[0.6875rem] font-mono text-[var(--stone)] uppercase">
+                          <span className="text-[0.6875rem] text-[var(--stone)] uppercase">
                             Client Profile 0{i + 1}
                           </span>
                         </div>
-                        <h3 className="mt-5 font-display text-2xl text-[var(--ivory)] font-light">
+                        <h3 className="t-card mt-5 text-[var(--ivory)]">
                           {w.t}
                         </h3>
-                        <p className="mt-1 text-xs uppercase tracking-wider text-[var(--gold)] font-medium">
+                        <p className="mt-1 t-label text-[var(--gold)]">
                           {w.subtitle}
                         </p>
                         <p className="mt-4 t-small text-[var(--sage)] leading-relaxed">

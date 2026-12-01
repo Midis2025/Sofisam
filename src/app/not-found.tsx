@@ -20,7 +20,7 @@ export default function NotFound() {
           name="towers-mono"
           alt=""
           decorative
-          sizes="100vw"
+          sizes="(max-width: 767px) 200vw, 100vw"
           priority
           focal="50% 40%"
           className="h-full w-full object-cover opacity-60"
@@ -34,7 +34,7 @@ export default function NotFound() {
             <p className="t-label text-gold">Status 404</p>
           </div>
 
-          <h1 className="t-h1 mt-eyebrow text-white font-light leading-[1.06]">
+          <h1 className="t-h1 mt-eyebrow text-white">
             Page not found.
           </h1>
 
@@ -54,7 +54,7 @@ export default function NotFound() {
           </div>
 
           <div className="mt-14 pt-8 border-t border-white/20">
-            <p className="text-xs uppercase tracking-widest text-[#e8c89b] font-mono">
+            <p className="t-label text-[#e8c89b]">
               Key Firm Destinations
             </p>
             <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-xs">

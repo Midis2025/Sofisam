@@ -81,7 +81,7 @@ export function ArticleBody({ insight }: { insight: Insight }) {
                       <p className="font-display text-xl sm:text-2xl lg:text-3xl font-light text-[var(--ivory)] leading-snug">
                         &ldquo;{insight.pullQuote}&rdquo;
                       </p>
-                      <footer className="mt-4 text-xs uppercase tracking-widest text-[var(--gold)] font-mono font-medium">
+                      <footer className="mt-4 t-label text-[var(--gold)]">
                         Strategic Takeaway
                       </footer>
                     </blockquote>
